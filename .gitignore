@@ -1,1 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+mlruns/
+mlflow.db*
+*.sqlite
+*.db
 .env
+.env.*
+!.env.example
+node_modules/
