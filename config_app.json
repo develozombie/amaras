@@ -1,132 +1,23 @@
 {
-  "titulo": "Amarás · segmentación de consumidoras",
-  "descripcion": "Consulta demostrativa para perfiles con historial de compra.",
   "modalidad": "segmentacion",
   "modelo": "GMM_k3",
   "seed": 986,
   "fecha_corte": "2025-09-30",
   "campos": [
-    {
-      "columna": "recencia_dias",
-      "etiqueta": "Días desde la última compra",
-      "tipo": "numero",
-      "control": "numero",
-      "valor": 60
-    },
-    {
-      "columna": "frecuencia_compras",
-      "etiqueta": "Compras al corte",
-      "tipo": "numero",
-      "control": "numero",
-      "valor": 3
-    },
-    {
-      "columna": "ticket_promedio",
-      "etiqueta": "Ticket promedio (S/)",
-      "tipo": "numero",
-      "control": "numero",
-      "valor": 30
-    },
-    {
-      "columna": "sesiones",
-      "etiqueta": "Sesiones al corte",
-      "tipo": "numero",
-      "control": "numero",
-      "valor": 8
-    },
-    {
-      "columna": "participacion_digital",
-      "etiqueta": "Proporción de compras digitales",
-      "tipo": "numero",
-      "control": "numero",
-      "valor": 0.5
-    },
-    {
-      "columna": "tasa_carrito",
-      "etiqueta": "Sesiones con carrito / sesiones",
-      "tipo": "numero",
-      "control": "numero",
-      "valor": 0.25
-    },
-    {
-      "columna": "tasa_abandono",
-      "etiqueta": "Carritos abandonados / carritos",
-      "tipo": "numero",
-      "control": "numero",
-      "valor": 0.4
-    },
-    {
-      "columna": "descuento_medio",
-      "etiqueta": "Descuento promedio (0–1)",
-      "tipo": "numero",
-      "control": "numero",
-      "valor": 0.05
-    },
-    {
-      "columna": "mix_tratamiento",
-      "etiqueta": "Mix de cuidados complementarios (0–1)",
-      "tipo": "numero",
-      "control": "numero",
-      "valor": 0.4
-    },
-    {
-      "columna": "mix_shampoo",
-      "etiqueta": "Mix de shampoo (0–1)",
-      "tipo": "numero",
-      "control": "numero",
-      "valor": 0.3
-    },
-    {
-      "columna": "tipo_cabello",
-      "etiqueta": "Tipo de cabello",
-      "tipo": "categoria",
-      "control": "lista",
-      "opciones": [
-        "crespo",
-        "liso",
-        "ondulado",
-        "rizado"
-      ],
-      "valor": "rizado"
-    },
-    {
-      "columna": "nivel_dano",
-      "etiqueta": "Daño declarado",
-      "tipo": "categoria",
-      "control": "lista",
-      "opciones": [
-        "alto",
-        "bajo",
-        "medio"
-      ],
-      "valor": "medio"
-    },
-    {
-      "columna": "coloracion",
-      "etiqueta": "Coloración (0 = no, 1 = sí)",
-      "tipo": "categoria",
-      "control": "lista",
-      "opciones": [
-        "0",
-        "1"
-      ],
-      "valor": "0"
-    },
-    {
-      "columna": "preocupacion_principal",
-      "etiqueta": "Necesidad principal",
-      "tipo": "categoria",
-      "control": "lista",
-      "opciones": [
-        "dano",
-        "definicion_rizos",
-        "frizz",
-        "grasa_raices",
-        "hidratacion",
-        "quiebre_largo"
-      ],
-      "valor": "definicion_rizos"
-    }
+    "recencia_dias",
+    "frecuencia_compras",
+    "ticket_promedio",
+    "sesiones",
+    "participacion_digital",
+    "tasa_carrito",
+    "tasa_abandono",
+    "descuento_medio",
+    "mix_tratamiento",
+    "mix_shampoo",
+    "tipo_cabello",
+    "nivel_dano",
+    "coloracion",
+    "preocupacion_principal"
   ],
   "numericos": {
     "recencia_dias": {
@@ -222,21 +113,5 @@
     }
   },
   "catalogo_aprobado_por_marca": false,
-  "version_modelo": "8a5a180bfd10",
-  "segmentacion": {
-    "segmentos": {
-      "0": {
-        "nombre": "S0 · Ocasionales digitales",
-        "accion": "Ofrecer diagnóstico de frizz y rutina revisada; no prometer efectos médicos."
-      },
-      "1": {
-        "nombre": "S1 · Recurrentes digitales",
-        "accion": "Ofrecer diagnóstico de frizz y rutina revisada; no prometer efectos médicos."
-      },
-      "2": {
-        "nombre": "S2 · Ocasionales omnicanal",
-        "accion": "Ofrecer diagnóstico de hidratacion y rutina revisada; no prometer efectos médicos."
-      }
-    }
-  }
+  "version_modelo": "6f4f688dc12b"
 }

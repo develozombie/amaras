@@ -1,0 +1,2 @@
+request_id,fecha_utc,version_modelo,segmento,latencia_ms,estado
+f1a2733d-de8c-40e5-8014-b5e76d6caecd,2026-11-28T14:38:30.826516+00:00,6f4f688dc12b,,8424.628,chat:consumidora:llm_ok

@@ -1,0 +1,16 @@
+{
+  "url": "https://amaras.pe/productos",
+  "consulta": "2026-11-23T19:53:08.770188-05:00",
+  "metodo": "Consulta de página pública sin autenticación. Solo taxonomía y descriptores breves, no perfiles ni reseñas personales.",
+  "uso": "Contexto de catálogo para el asesor; no se añade a las variables del clustering.",
+  "hechos": {
+    "Largo Amazónico": "fortaleza y largo",
+    "Bendito Clima de Lima": "control del frizz",
+    "Raíces y Puntas Felices": "purificación e hidratación",
+    "Diosa Rulosa": "hidratación y definición",
+    "Magia Andina": "restauración",
+    "Reparación Divina": "reparación y nutrición",
+    "Amor de Verano": "hidratación"
+  },
+  "limite": "La página no acredita aprobación individual de SKU, precios, claims ni disponibilidad histórica. No se afirma que el checkout esté habilitado o caído."
+}

@@ -1,6 +1,6 @@
+artifact_path: /Users/joseyapur/Documents/AmarasFinalCienciaDeDatos/mlruns/1/models/m-99720ba37cfa42fda0071f400ef9776a/artifacts
 flavors:
   python_function:
-    code: code
     env:
       conda: conda.yaml
       virtualenv: python_env.yaml
@@ -9,33 +9,30 @@ flavors:
     predict_fn: predict
     python_version: 3.13.14
   sklearn:
-    code: code
+    code: null
     pickled_model: model.pkl
     serialization_format: cloudpickle
     sklearn_version: 1.7.2
 is_signature_from_type_hint: false
-metadata:
-  modelo_original_sha256: aa5d63e694c6a8e3f2066b17be620665554e5f0fecc7278363922ba1ca93fb7c
-  origen: "Pipeline campe\xF3n exportado desde Colab; sin reentrenamiento."
 mlflow_version: 3.6.0
-model_id: null
-model_size_bytes: 7070
-model_uuid: f6ce825812af4fca8c932faa01cfc051
+model_id: m-99720ba37cfa42fda0071f400ef9776a
+model_size_bytes: 6483
+model_uuid: m-99720ba37cfa42fda0071f400ef9776a
 prompts: null
+run_id: 74d41b9aa7044819a35c820b0bb8ca67
 signature:
-  inputs: '[{"type": "double", "name": "recencia_dias", "required": true}, {"type":
-    "double", "name": "frecuencia_compras", "required": true}, {"type": "double",
-    "name": "ticket_promedio", "required": true}, {"type": "double", "name": "sesiones",
-    "required": true}, {"type": "double", "name": "participacion_digital", "required":
-    true}, {"type": "double", "name": "tasa_carrito", "required": true}, {"type":
-    "double", "name": "tasa_abandono", "required": true}, {"type": "double", "name":
-    "descuento_medio", "required": true}, {"type": "double", "name": "mix_tratamiento",
-    "required": true}, {"type": "double", "name": "mix_shampoo", "required": true},
-    {"type": "string", "name": "tipo_cabello", "required": true}, {"type": "string",
-    "name": "nivel_dano", "required": true}, {"type": "string", "name": "coloracion",
-    "required": true}, {"type": "string", "name": "preocupacion_principal", "required":
-    true}]'
+  inputs: '[{"type": "long", "name": "recencia_dias", "required": true}, {"type":
+    "long", "name": "frecuencia_compras", "required": true}, {"type": "double", "name":
+    "ticket_promedio", "required": true}, {"type": "double", "name": "sesiones", "required":
+    true}, {"type": "double", "name": "participacion_digital", "required": true},
+    {"type": "double", "name": "tasa_carrito", "required": true}, {"type": "double",
+    "name": "tasa_abandono", "required": true}, {"type": "double", "name": "descuento_medio",
+    "required": true}, {"type": "double", "name": "mix_tratamiento", "required": true},
+    {"type": "double", "name": "mix_shampoo", "required": true}, {"type": "string",
+    "name": "tipo_cabello", "required": true}, {"type": "string", "name": "nivel_dano",
+    "required": true}, {"type": "string", "name": "coloracion", "required": true},
+    {"type": "string", "name": "preocupacion_principal", "required": true}]'
   outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
   params: null
 type_hint_from_example: false
-utc_time_created: '2026-11-28 01:53:26.334091'
+utc_time_created: '2026-11-24 00:53:36.987225'

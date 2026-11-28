@@ -1,0 +1,2 @@
+fecha_hora,estado,segmento,latencia_ms,recencia_dias,frecuencia_compras,ticket_promedio,sesiones,participacion_digital,tasa_carrito,tasa_abandono,descuento_medio,mix_tratamiento,mix_shampoo,tipo_cabello,nivel_dano,coloracion,preocupacion_principal
+2026-11-28T14:12:38,ok,1,69.9,60,3,30,8,0.5,0.25,0.4,0.05,0.4,0.3,rizado,medio,0,definicion_rizos

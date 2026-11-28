@@ -1,0 +1,26 @@
+{
+  "0": {
+    "nombre": "S0 · Ocasionales digitales",
+    "preocupacion": "frizz",
+    "accion": "Ofrecer diagnóstico de frizz y rutina revisada; no prometer efectos médicos.",
+    "responsable": "CRM y especialista de marca",
+    "canal": "WhatsApp con consentimiento o asesor en sesión",
+    "kpi": "Conversión por persona elegible en piloto aleatorizado"
+  },
+  "1": {
+    "nombre": "S1 · Recurrentes digitales",
+    "preocupacion": "frizz",
+    "accion": "Ofrecer diagnóstico de frizz y rutina revisada; no prometer efectos médicos.",
+    "responsable": "CRM y especialista de marca",
+    "canal": "WhatsApp con consentimiento o asesor en sesión",
+    "kpi": "Conversión por persona elegible en piloto aleatorizado"
+  },
+  "2": {
+    "nombre": "S2 · Ocasionales omnicanal",
+    "preocupacion": "hidratacion",
+    "accion": "Ofrecer diagnóstico de hidratacion y rutina revisada; no prometer efectos médicos.",
+    "responsable": "CRM y especialista de marca",
+    "canal": "WhatsApp con consentimiento o asesor en sesión",
+    "kpi": "Conversión por persona elegible en piloto aleatorizado"
+  }
+}
